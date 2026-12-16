@@ -1,0 +1,98 @@
+{
+  "version": 3,
+  "name": "melee_guard",
+  "author": "cursedtech",
+  "description": "melee guard",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 8,
+    "stopTick": 11,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": false,
+    "moves": [
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -103
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "yaw": -28
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "pitch": -103
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "yaw": 28
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "body": {
+          "pitch": 9
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -103
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "yaw": -28
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "pitch": -103
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "yaw": 28
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "body": {
+          "pitch": 9
+        }
+      }
+    ]
+  }
+}

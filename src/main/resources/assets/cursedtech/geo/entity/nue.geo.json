@@ -1,0 +1,576 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.nue",
+    "texture_width": 128,
+    "texture_height": 64,
+    "visible_bounds_width": 5,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "root",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "bird",
+     "parent": "root",
+     "pivot": [
+      0.0,
+      24.0,
+      0.0
+     ]
+    },
+    {
+     "name": "body",
+     "parent": "bird",
+     "pivot": [
+      0.0,
+      10.0,
+      0.0
+     ],
+     "rotation": [
+      2.8648,
+      0.0,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -5.0,
+        6.0,
+        -7.0
+       ],
+       "size": [
+        10,
+        8,
+        14
+       ],
+       "uv": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "ruff",
+     "parent": "bird",
+     "pivot": [
+      0.0,
+      12.0,
+      -6.5
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -5.5,
+        7.5,
+        -8.5
+       ],
+       "size": [
+        11,
+        9,
+        4
+       ],
+       "uv": [
+        48,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "name": "head",
+     "parent": "bird",
+     "pivot": [
+      0.0,
+      14.0,
+      -8.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -4.0,
+        13.0,
+        -14.0
+       ],
+       "size": [
+        8,
+        7,
+        7
+       ],
+       "uv": [
+        48,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "beak",
+     "parent": "head",
+     "pivot": [
+      0.0,
+      14.0,
+      -8.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -1.0,
+        14.5,
+        -16.0
+       ],
+       "size": [
+        2,
+        2,
+        2
+       ],
+       "uv": [
+        78,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "crest_l",
+     "parent": "head",
+     "pivot": [
+      2.5,
+      20.0,
+      -9.5
+     ],
+     "rotation": [
+      -34.3775,
+      0.0,
+      8.5944
+     ],
+     "cubes": [
+      {
+       "origin": [
+        2.0,
+        20.0,
+        -11.0
+       ],
+       "size": [
+        1,
+        4,
+        3
+       ],
+       "uv": [
+        78,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "name": "crest_r",
+     "parent": "head",
+     "pivot": [
+      -2.5,
+      20.0,
+      -9.5
+     ],
+     "rotation": [
+      -34.3775,
+      0.0,
+      -8.5944
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -3.0,
+        20.0,
+        -11.0
+       ],
+       "size": [
+        1,
+        4,
+        3
+       ],
+       "uv": [
+        78,
+        4
+       ],
+       "mirror": true
+      }
+     ]
+    },
+    {
+     "name": "wing_r",
+     "parent": "bird",
+     "pivot": [
+      -5.0,
+      13.0,
+      -2.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -19.0,
+        12.5,
+        -7.0
+       ],
+       "size": [
+        14,
+        1,
+        10
+       ],
+       "uv": [
+        0,
+        22
+       ]
+      },
+      {
+       "origin": [
+        -19.0,
+        13.5,
+        -7.0
+       ],
+       "size": [
+        14,
+        1,
+        3
+       ],
+       "uv": [
+        66,
+        43
+       ]
+      }
+     ]
+    },
+    {
+     "name": "wing_r_tip",
+     "parent": "wing_r",
+     "pivot": [
+      -19.0,
+      13.0,
+      -1.5
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -35.0,
+        12.5,
+        -5.5
+       ],
+       "size": [
+        16,
+        1,
+        9
+       ],
+       "uv": [
+        0,
+        33
+       ]
+      }
+     ]
+    },
+    {
+     "name": "wing_l",
+     "parent": "bird",
+     "pivot": [
+      5.0,
+      13.0,
+      -2.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        5.0,
+        12.5,
+        -7.0
+       ],
+       "size": [
+        14,
+        1,
+        10
+       ],
+       "uv": [
+        0,
+        22
+       ],
+       "mirror": true
+      },
+      {
+       "origin": [
+        5.0,
+        13.5,
+        -7.0
+       ],
+       "size": [
+        14,
+        1,
+        3
+       ],
+       "uv": [
+        66,
+        43
+       ],
+       "mirror": true
+      }
+     ]
+    },
+    {
+     "name": "wing_l_tip",
+     "parent": "wing_l",
+     "pivot": [
+      19.0,
+      13.0,
+      -1.5
+     ],
+     "cubes": [
+      {
+       "origin": [
+        19.0,
+        12.5,
+        -5.5
+       ],
+       "size": [
+        16,
+        1,
+        9
+       ],
+       "uv": [
+        0,
+        33
+       ],
+       "mirror": true
+      }
+     ]
+    },
+    {
+     "name": "tail",
+     "parent": "bird",
+     "pivot": [
+      0.0,
+      12.0,
+      6.5
+     ],
+     "rotation": [
+      8.5944,
+      0.0,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -4.0,
+        11.5,
+        6.5
+       ],
+       "size": [
+        8,
+        1,
+        12
+       ],
+       "uv": [
+        0,
+        43
+       ]
+      }
+     ]
+    },
+    {
+     "name": "tail_l",
+     "parent": "tail",
+     "pivot": [
+      3.0,
+      11.8,
+      6.5
+     ],
+     "rotation": [
+      0.0,
+      22.9183,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        1.5,
+        11.3,
+        6.5
+       ],
+       "size": [
+        3,
+        1,
+        10
+       ],
+       "uv": [
+        40,
+        43
+       ]
+      }
+     ]
+    },
+    {
+     "name": "tail_r",
+     "parent": "tail",
+     "pivot": [
+      -3.0,
+      11.8,
+      6.5
+     ],
+     "rotation": [
+      0.0,
+      -22.9183,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -4.5,
+        11.3,
+        6.5
+       ],
+       "size": [
+        3,
+        1,
+        10
+       ],
+       "uv": [
+        40,
+        43
+       ],
+       "mirror": true
+      }
+     ]
+    },
+    {
+     "name": "leg_l",
+     "parent": "bird",
+     "pivot": [
+      2.5,
+      6.5,
+      1.0
+     ],
+     "rotation": [
+      51.5662,
+      0.0,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        1.5,
+        0.5,
+        0.0
+       ],
+       "size": [
+        2,
+        6,
+        2
+       ],
+       "uv": [
+        86,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "talon_l",
+     "parent": "leg_l",
+     "pivot": [
+      2.5,
+      0.5,
+      1.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        1.0,
+        -0.5,
+        -1.5
+       ],
+       "size": [
+        3,
+        1,
+        4
+       ],
+       "uv": [
+        94,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "leg_r",
+     "parent": "bird",
+     "pivot": [
+      -2.5,
+      6.5,
+      1.0
+     ],
+     "rotation": [
+      51.5662,
+      0.0,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -3.5,
+        0.5,
+        0.0
+       ],
+       "size": [
+        2,
+        6,
+        2
+       ],
+       "uv": [
+        86,
+        0
+       ],
+       "mirror": true
+      }
+     ]
+    },
+    {
+     "name": "talon_r",
+     "parent": "leg_r",
+     "pivot": [
+      -2.5,
+      0.5,
+      1.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -4.0,
+        -0.5,
+        -1.5
+       ],
+       "size": [
+        3,
+        1,
+        4
+       ],
+       "uv": [
+        94,
+        0
+       ],
+       "mirror": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

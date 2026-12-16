@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.cursedtech.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "GameMenuScreenMixin",
+    "GameRendererMixin",
+    "WorldRendererMixin",
+    "InGameHudMixin",
+    "ShrineFogMixin",
+    "DomainAmbienceMixin",
+    "ShrineSkyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

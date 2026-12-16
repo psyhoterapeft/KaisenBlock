@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "name": "melee_yuji_finish",
+  "author": "cursedtech",
+  "description": "melee yuji finish",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 8,
+    "stopTick": 11,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": true,
+    "moves": [
+      {"tick": 0, "easing": "OUTCUBIC", "turn": 0, "comment": "contact committed lunging straight", "rightArm": {"pitch": -113, "yaw": -14, "roll": 7, "bend": 13}, "leftArm": {"pitch": -48, "yaw": 19, "roll": -25, "bend": 83}, "body": {"pitch": 24, "yaw": -31, "roll": 12}, "head": {"pitch": -10, "yaw": 17, "roll": -5}, "rightLeg": {"pitch": -45, "yaw": 0, "roll": 0, "bend": 31}, "leftLeg": {"pitch": 14, "yaw": 0, "roll": 0, "bend": 45}},
+      {"tick": 1, "easing": "OUTQUAD", "turn": 0, "comment": "rise through the chest after impact", "rightArm": {"pitch": -127, "yaw": -19, "roll": 1, "bend": 28}, "leftArm": {"pitch": -56, "yaw": 24, "roll": -24, "bend": 80}, "body": {"pitch": 32, "yaw": -43, "roll": 14}, "head": {"pitch": -14, "yaw": 22, "roll": -5}, "rightLeg": {"pitch": -47, "yaw": 0, "roll": 0, "bend": 44}, "leftLeg": {"pitch": 18, "yaw": 0, "roll": 0, "bend": 42}},
+      {"tick": 2, "easing": "INOUTSINE", "turn": 0, "comment": "buckle the extended elbow on recovery", "rightArm": {"pitch": -77, "yaw": 17, "roll": 21, "bend": 62}, "leftArm": {"pitch": -63, "yaw": 19, "roll": -18, "bend": 78}, "body": {"pitch": 24, "yaw": -26, "roll": 11}, "head": {"pitch": -7, "yaw": 16, "roll": -4}, "rightLeg": {"pitch": -37, "yaw": 0, "roll": 0, "bend": 42}, "leftLeg": {"pitch": 21, "yaw": 0, "roll": 0, "bend": 39}},
+      {"tick": 4, "easing": "INQUAD", "turn": 0, "comment": "switch the supporting hip", "rightArm": {"pitch": -61, "yaw": -30, "roll": 24, "bend": 85}, "leftArm": {"pitch": -56, "yaw": 16, "roll": -17, "bend": 74}, "body": {"pitch": 13, "yaw": 19, "roll": -9}, "head": {"pitch": -4, "yaw": -13, "roll": 3}, "rightLeg": {"pitch": -26, "yaw": 0, "roll": 0, "bend": 34}, "leftLeg": {"pitch": 27, "yaw": 0, "roll": 0, "bend": 31}},
+      {"tick": 6, "easing": "OUTQUAD", "turn": 0, "comment": "spring back toward guard", "rightArm": {"pitch": -26, "yaw": -12, "roll": 13, "bend": 38}, "leftArm": {"pitch": -22, "yaw": 10, "roll": -11, "bend": 33}, "body": {"pitch": 6, "yaw": 8, "roll": -4}, "head": {"pitch": -1, "yaw": -5, "roll": 0}, "rightLeg": {"pitch": -13, "yaw": 0, "roll": 0, "bend": 17}, "leftLeg": {"pitch": 13, "yaw": 0, "roll": 0, "bend": 16}},
+      {"tick": 8, "easing": "INOUTSINE", "turn": 0, "comment": "settle", "rightArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "body": {"pitch": 0, "yaw": 0, "roll": 0}, "head": {"pitch": 0, "yaw": 0, "roll": 0}, "rightLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}}
+    ]
+  }
+}

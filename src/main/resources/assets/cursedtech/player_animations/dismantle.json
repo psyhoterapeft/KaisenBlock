@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "name": "dismantle",
+  "author": "notnyashka",
+  "description": "Cursed Tech: dismantle",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 14,
+    "stopTick": 19,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": true,
+    "moves": [
+      {"tick": 0, "easing": "INOUTSINE", "turn": 0, "comment": "folded wrist across ribs", "rightArm": {"pitch": -43, "yaw": -23, "roll": 18, "bend": 71}, "leftArm": {"pitch": -38, "yaw": 21, "roll": -8, "bend": 52}, "body": {"pitch": 8, "yaw": 23, "roll": -7}, "head": {"pitch": 1, "yaw": -17, "roll": 2}, "rightLeg": {"pitch": -14, "yaw": 0, "roll": 0, "bend": 25}, "leftLeg": {"pitch": 18, "yaw": 0, "roll": 0, "bend": 31}},
+      {"tick": 1, "easing": "INOUTSINE", "turn": 0, "comment": "move the hip first", "rightArm": {"pitch": -60, "yaw": -51, "roll": 26, "bend": 79}, "leftArm": {"pitch": -49, "yaw": 22, "roll": -13, "bend": 63}, "body": {"pitch": 15, "yaw": 38, "roll": -9}, "head": {"pitch": -1, "yaw": -23, "roll": 4}, "rightLeg": {"pitch": -18, "yaw": 0, "roll": 0, "bend": 27}, "leftLeg": {"pitch": 26, "yaw": 0, "roll": 0, "bend": 35}},
+      {"tick": 2, "easing": "INQUAD", "turn": 0, "comment": "last windup", "rightArm": {"pitch": -69, "yaw": -53, "roll": 27, "bend": 75}, "leftArm": {"pitch": -44, "yaw": 19, "roll": -13, "bend": 54}, "body": {"pitch": 10, "yaw": 32, "roll": -9}, "head": {"pitch": -4, "yaw": -20, "roll": 4}, "rightLeg": {"pitch": -20, "yaw": 0, "roll": 0, "bend": 29}, "leftLeg": {"pitch": 25, "yaw": 0, "roll": 0, "bend": 35}},
+      {"tick": 3, "easing": "OUTCUBIC", "turn": 0, "comment": "contact diagonal flick", "rightArm": {"pitch": -109, "yaw": 36, "roll": -11, "bend": 18}, "leftArm": {"pitch": -25, "yaw": 7, "roll": -23, "bend": 51}, "body": {"pitch": -9, "yaw": -24, "roll": 8}, "head": {"pitch": -7, "yaw": 16, "roll": -4}, "rightLeg": {"pitch": -29, "yaw": 0, "roll": 0, "bend": 15}, "leftLeg": {"pitch": 11, "yaw": 0, "roll": 0, "bend": 29}},
+      {"tick": 4, "easing": "OUTQUAD", "turn": 0, "comment": "fingers trail out of the flick", "rightArm": {"pitch": -91, "yaw": 57, "roll": -22, "bend": 27}, "leftArm": {"pitch": -17, "yaw": 11, "roll": -26, "bend": 46}, "body": {"pitch": -7, "yaw": -35, "roll": 13}, "head": {"pitch": -1, "yaw": 20, "roll": -4}, "rightLeg": {"pitch": -27, "yaw": 0, "roll": 0, "bend": 18}, "leftLeg": {"pitch": 6, "yaw": 0, "roll": 0, "bend": 30}},
+      {"tick": 7, "easing": "INOUTSINE", "turn": 0, "comment": "opposite shoulder arrests turn", "rightArm": {"pitch": -69, "yaw": 27, "roll": 3, "bend": 43}, "leftArm": {"pitch": -35, "yaw": 14, "roll": -17, "bend": 62}, "body": {"pitch": 10, "yaw": -12, "roll": 6}, "head": {"pitch": -4, "yaw": 9, "roll": -2}, "rightLeg": {"pitch": -21, "yaw": 0, "roll": 0, "bend": 24}, "leftLeg": {"pitch": 15, "yaw": 0, "roll": 0, "bend": 19}},
+      {"tick": 10, "easing": "INOUTSINE", "turn": 0, "comment": "return the elbow, then hand", "rightArm": {"pitch": -26, "yaw": 12, "roll": 12, "bend": 25}, "leftArm": {"pitch": -17, "yaw": 4, "roll": -9, "bend": 25}, "body": {"pitch": 4, "yaw": 6, "roll": 0}, "head": {"pitch": 0, "yaw": -2, "roll": 0}, "rightLeg": {"pitch": -7, "yaw": 0, "roll": 0, "bend": 11}, "leftLeg": {"pitch": 9, "yaw": 0, "roll": 0, "bend": 11}},
+      {"tick": 14, "easing": "OUTQUAD", "turn": 0, "comment": "settle", "rightArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "body": {"pitch": 0, "yaw": 0, "roll": 0}, "head": {"pitch": 0, "yaw": 0, "roll": 0}, "rightLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}}
+    ]
+  }
+}

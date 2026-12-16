@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "name": "melee_yuta_finish",
+  "author": "cursedtech",
+  "description": "melee yuta finish",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 8,
+    "stopTick": 11,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": true,
+    "moves": [
+      {"tick": 0, "easing": "OUTCUBIC", "turn": 0, "comment": "contact supported reverse elbow", "rightArm": {"pitch": -83, "yaw": -39, "roll": 29, "bend": 36}, "leftArm": {"pitch": -66, "yaw": 12, "roll": -15, "bend": 70}, "body": {"pitch": 16, "yaw": 24, "roll": -11}, "head": {"pitch": -9, "yaw": -18, "roll": 5}, "rightLeg": {"pitch": -31, "yaw": 0, "roll": 0, "bend": 29}, "leftLeg": {"pitch": 23, "yaw": 0, "roll": 0, "bend": 36}},
+      {"tick": 1, "easing": "OUTQUAD", "turn": 0, "comment": "turn the shoulder past the wrist", "rightArm": {"pitch": -74, "yaw": -55, "roll": 34, "bend": 48}, "leftArm": {"pitch": -54, "yaw": 14, "roll": -19, "bend": 77}, "body": {"pitch": 23, "yaw": 36, "roll": -16}, "head": {"pitch": -7, "yaw": -23, "roll": 5}, "rightLeg": {"pitch": -34, "yaw": 0, "roll": 0, "bend": 39}, "leftLeg": {"pitch": 27, "yaw": 0, "roll": 0, "bend": 38}},
+      {"tick": 2, "easing": "INOUTSINE", "turn": 0, "comment": "keep the other hand close to chest", "rightArm": {"pitch": -73, "yaw": -33, "roll": 24, "bend": 61}, "leftArm": {"pitch": -73, "yaw": 15, "roll": -22, "bend": 78}, "body": {"pitch": 17, "yaw": 21, "roll": -10}, "head": {"pitch": -4, "yaw": -15, "roll": 4}, "rightLeg": {"pitch": -29, "yaw": 0, "roll": 0, "bend": 37}, "leftLeg": {"pitch": 24, "yaw": 0, "roll": 0, "bend": 35}},
+      {"tick": 4, "easing": "INQUAD", "turn": 0, "comment": "unwind into an angled guard", "rightArm": {"pitch": -49, "yaw": -6, "roll": 19, "bend": 66}, "leftArm": {"pitch": -54, "yaw": 17, "roll": -15, "bend": 58}, "body": {"pitch": 12, "yaw": -11, "roll": 6}, "head": {"pitch": -4, "yaw": 8, "roll": -3}, "rightLeg": {"pitch": -21, "yaw": 0, "roll": 0, "bend": 29}, "leftLeg": {"pitch": 19, "yaw": 0, "roll": 0, "bend": 27}},
+      {"tick": 6, "easing": "OUTQUAD", "turn": 0, "comment": "left palm is the last to drop", "rightArm": {"pitch": -21, "yaw": -9, "roll": 9, "bend": 28}, "leftArm": {"pitch": -31, "yaw": 9, "roll": -11, "bend": 33}, "body": {"pitch": 5, "yaw": -5, "roll": 2}, "head": {"pitch": -1, "yaw": 4, "roll": 0}, "rightLeg": {"pitch": -9, "yaw": 0, "roll": 0, "bend": 12}, "leftLeg": {"pitch": 11, "yaw": 0, "roll": 0, "bend": 15}},
+      {"tick": 8, "easing": "INOUTSINE", "turn": 0, "comment": "settle", "rightArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "body": {"pitch": 0, "yaw": 0, "roll": 0}, "head": {"pitch": 0, "yaw": 0, "roll": 0}, "rightLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}}
+    ]
+  }
+}

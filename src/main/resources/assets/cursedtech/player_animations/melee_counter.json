@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "name": "melee_counter",
+  "author": "cursedtech",
+  "description": "melee counter",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 8,
+    "stopTick": 11,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": true,
+    "moves": [
+      {"tick": 0, "easing": "OUTCUBIC", "turn": 0, "comment": "contact return through the parry opening", "rightArm": {"pitch": -102, "yaw": -21, "roll": -7, "bend": 19}, "leftArm": {"pitch": -84, "yaw": 32, "roll": -17, "bend": 71}, "body": {"pitch": 13, "yaw": -22, "roll": 9}, "head": {"pitch": -8, "yaw": 14, "roll": -4}, "rightLeg": {"pitch": -34, "yaw": 0, "roll": 0, "bend": 18}, "leftLeg": {"pitch": 11, "yaw": 0, "roll": 0, "bend": 39}},
+      {"tick": 1, "easing": "OUTQUAD", "turn": 0, "comment": "opposite palm picks up the guard", "rightArm": {"pitch": -116, "yaw": -22, "roll": -12, "bend": 23}, "leftArm": {"pitch": -75, "yaw": 28, "roll": -21, "bend": 86}, "body": {"pitch": 21, "yaw": -34, "roll": 15}, "head": {"pitch": -10, "yaw": 21, "roll": -5}, "rightLeg": {"pitch": -37, "yaw": 0, "roll": 0, "bend": 21}, "leftLeg": {"pitch": 12, "yaw": 0, "roll": 0, "bend": 43}},
+      {"tick": 2, "easing": "INOUTSINE", "turn": 0, "comment": "right hand comes back around the left", "rightArm": {"pitch": -73, "yaw": 17, "roll": 14, "bend": 62}, "leftArm": {"pitch": -67, "yaw": 23, "roll": -23, "bend": 75}, "body": {"pitch": 14, "yaw": -21, "roll": 10}, "head": {"pitch": -6, "yaw": 14, "roll": -3}, "rightLeg": {"pitch": -29, "yaw": 0, "roll": 0, "bend": 31}, "leftLeg": {"pitch": 20, "yaw": 0, "roll": 0, "bend": 35}},
+      {"tick": 4, "easing": "INQUAD", "turn": 0, "comment": "retake the guard", "rightArm": {"pitch": -53, "yaw": -20, "roll": 18, "bend": 75}, "leftArm": {"pitch": -61, "yaw": 17, "roll": -19, "bend": 68}, "body": {"pitch": 7, "yaw": 15, "roll": -7}, "head": {"pitch": -3, "yaw": -12, "roll": 3}, "rightLeg": {"pitch": -21, "yaw": 0, "roll": 0, "bend": 24}, "leftLeg": {"pitch": 22, "yaw": 0, "roll": 0, "bend": 26}},
+      {"tick": 6, "easing": "OUTQUAD", "turn": 0, "comment": "soften the arms after the counter", "rightArm": {"pitch": -23, "yaw": -9, "roll": 11, "bend": 26}, "leftArm": {"pitch": -25, "yaw": 10, "roll": -9, "bend": 29}, "body": {"pitch": 4, "yaw": 8, "roll": -2}, "head": {"pitch": 0, "yaw": -5, "roll": 0}, "rightLeg": {"pitch": -10, "yaw": 0, "roll": 0, "bend": 13}, "leftLeg": {"pitch": 11, "yaw": 0, "roll": 0, "bend": 14}},
+      {"tick": 8, "easing": "INOUTSINE", "turn": 0, "comment": "settle", "rightArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "body": {"pitch": 0, "yaw": 0, "roll": 0}, "head": {"pitch": 0, "yaw": 0, "roll": 0}, "rightLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}}
+    ]
+  }
+}

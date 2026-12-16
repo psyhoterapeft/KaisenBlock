@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "name": "sword_domain",
+  "author": "Cursed Techniques",
+  "description": "Cursed Techniques sword_domain",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 30,
+    "stopTick": 37,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": true,
+    "moves": [
+      {"tick": 0, "easing": "INOUTSINE", "turn": 0, "comment": "sword-line elbow behind body", "rightArm": {"pitch": -41, "yaw": 23, "roll": 25, "bend": 68}, "leftArm": {"pitch": -67, "yaw": 17, "roll": -26, "bend": 57}, "body": {"pitch": 13, "yaw": 20, "roll": -9}, "head": {"pitch": 2, "yaw": -13, "roll": 3}, "rightLeg": {"pitch": -17, "yaw": 0, "roll": 0, "bend": 21}, "leftLeg": {"pitch": 19, "yaw": 0, "roll": 0, "bend": 31}},
+      {"tick": 4, "easing": "INQUAD", "turn": 0, "comment": "catch the blade line diagonally", "rightArm": {"pitch": -107, "yaw": 44, "roll": 30, "bend": 63}, "leftArm": {"pitch": -83, "yaw": -10, "roll": -23, "bend": 66}, "body": {"pitch": 16, "yaw": 31, "roll": -9}, "head": {"pitch": -7, "yaw": -19, "roll": 4}, "rightLeg": {"pitch": -24, "yaw": 0, "roll": 0, "bend": 34}, "leftLeg": {"pitch": 30, "yaw": 0, "roll": 0, "bend": 38}},
+      {"tick": 6, "easing": "OUTCUBIC", "turn": 0, "comment": "contact trace the authentic vow", "rightArm": {"pitch": -118, "yaw": 19, "roll": 24, "bend": 46}, "leftArm": {"pitch": -96, "yaw": -23, "roll": -24, "bend": 53}, "body": {"pitch": 5, "yaw": 2, "roll": 7}, "head": {"pitch": -9, "yaw": -3, "roll": -2}, "rightLeg": {"pitch": -34, "yaw": 0, "roll": 0, "bend": 24}, "leftLeg": {"pitch": 17, "yaw": 0, "roll": 0, "bend": 38}},
+      {"tick": 9, "easing": "OUTQUAD", "turn": 0, "comment": "sword hand rises above the off hand", "rightArm": {"pitch": -126, "yaw": 0, "roll": 23, "bend": 31}, "leftArm": {"pitch": -71, "yaw": -6, "roll": -31, "bend": 59}, "body": {"pitch": -9, "yaw": -17, "roll": 9}, "head": {"pitch": -10, "yaw": 8, "roll": -3}, "rightLeg": {"pitch": -37, "yaw": 0, "roll": 0, "bend": 18}, "leftLeg": {"pitch": 12, "yaw": 0, "roll": 0, "bend": 34}},
+      {"tick": 14, "easing": "INOUTSINE", "turn": 0, "comment": "left palm pushes down first", "rightArm": {"pitch": -99, "yaw": -13, "roll": 17, "bend": 43}, "leftArm": {"pitch": -49, "yaw": 10, "roll": -29, "bend": 55}, "body": {"pitch": -4, "yaw": -24, "roll": 10}, "head": {"pitch": -4, "yaw": 12, "roll": -4}, "rightLeg": {"pitch": -28, "yaw": 0, "roll": 0, "bend": 20}, "leftLeg": {"pitch": 12, "yaw": 0, "roll": 0, "bend": 31}},
+      {"tick": 20, "easing": "INOUTSINE", "turn": 0, "comment": "lower the blade and unlock stance", "rightArm": {"pitch": -66, "yaw": -9, "roll": 20, "bend": 53}, "leftArm": {"pitch": -39, "yaw": 12, "roll": -17, "bend": 42}, "body": {"pitch": 9, "yaw": -4, "roll": 0}, "head": {"pitch": -3, "yaw": 4, "roll": 0}, "rightLeg": {"pitch": -17, "yaw": 0, "roll": 0, "bend": 24}, "leftLeg": {"pitch": 14, "yaw": 0, "roll": 0, "bend": 22}},
+      {"tick": 26, "easing": "OUTQUAD", "turn": 0, "comment": "both arms rest", "rightArm": {"pitch": -25, "yaw": -10, "roll": 13, "bend": 26}, "leftArm": {"pitch": -16, "yaw": 6, "roll": -10, "bend": 22}, "body": {"pitch": 4, "yaw": 5, "roll": -2}, "head": {"pitch": 0, "yaw": -3, "roll": 0}, "rightLeg": {"pitch": -9, "yaw": 0, "roll": 0, "bend": 12}, "leftLeg": {"pitch": 8, "yaw": 0, "roll": 0, "bend": 14}},
+      {"tick": 30, "easing": "INOUTSINE", "turn": 0, "comment": "settle", "rightArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "body": {"pitch": 0, "yaw": 0, "roll": 0}, "head": {"pitch": 0, "yaw": 0, "roll": 0}, "rightLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}}
+    ]
+  }
+}

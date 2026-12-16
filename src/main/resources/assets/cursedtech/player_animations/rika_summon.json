@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "name": "rika_summon",
+  "author": "Cursed Techniques",
+  "description": "Cursed Techniques rika_summon",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 21,
+    "stopTick": 27,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": true,
+    "moves": [
+      {"tick": 0, "easing": "OUTCUBIC", "turn": 0, "comment": "contact display the ring, left shields chest", "rightArm": {"pitch": -108, "yaw": -6, "roll": 12, "bend": 49}, "leftArm": {"pitch": -62, "yaw": 25, "roll": -24, "bend": 68}, "body": {"pitch": -2, "yaw": -19, "roll": 9}, "head": {"pitch": -7, "yaw": 12, "roll": -3}, "rightLeg": {"pitch": -29, "yaw": 0, "roll": 0, "bend": 20}, "leftLeg": {"pitch": 10, "yaw": 0, "roll": 0, "bend": 33}},
+      {"tick": 2, "easing": "OUTQUAD", "turn": 0, "comment": "step behind the reaching hand", "rightArm": {"pitch": -117, "yaw": -13, "roll": 9, "bend": 36}, "leftArm": {"pitch": -45, "yaw": 24, "roll": -24, "bend": 62}, "body": {"pitch": -12, "yaw": -25, "roll": 10}, "head": {"pitch": -10, "yaw": 16, "roll": -3}, "rightLeg": {"pitch": -34, "yaw": 0, "roll": 0, "bend": 14}, "leftLeg": {"pitch": 12, "yaw": 0, "roll": 0, "bend": 32}},
+      {"tick": 4, "easing": "INOUTSINE", "turn": 0, "comment": "left shoulder checks behind", "rightArm": {"pitch": -91, "yaw": -14, "roll": 17, "bend": 56}, "leftArm": {"pitch": -41, "yaw": 21, "roll": -28, "bend": 58}, "body": {"pitch": -4, "yaw": 11, "roll": 4}, "head": {"pitch": -5, "yaw": -17, "roll": 4}, "rightLeg": {"pitch": -27, "yaw": 0, "roll": 0, "bend": 20}, "leftLeg": {"pitch": 19, "yaw": 0, "roll": 0, "bend": 35}},
+      {"tick": 7, "easing": "INQUAD", "turn": 0, "comment": "let the ring turn inward", "rightArm": {"pitch": -89, "yaw": 2, "roll": 12, "bend": 71}, "leftArm": {"pitch": -62, "yaw": 19, "roll": -18, "bend": 69}, "body": {"pitch": 9, "yaw": 21, "roll": -7}, "head": {"pitch": -3, "yaw": -14, "roll": 4}, "rightLeg": {"pitch": -20, "yaw": 0, "roll": 0, "bend": 28}, "leftLeg": {"pitch": 26, "yaw": 0, "roll": 0, "bend": 38}},
+      {"tick": 11, "easing": "OUTQUAD", "turn": 0, "comment": "right hand loosens; left still guards", "rightArm": {"pitch": -58, "yaw": -12, "roll": 19, "bend": 58}, "leftArm": {"pitch": -56, "yaw": 18, "roll": -17, "bend": 66}, "body": {"pitch": 4, "yaw": 10, "roll": -4}, "head": {"pitch": 2, "yaw": -8, "roll": 3}, "rightLeg": {"pitch": -18, "yaw": 0, "roll": 0, "bend": 23}, "leftLeg": {"pitch": 18, "yaw": 0, "roll": 0, "bend": 30}},
+      {"tick": 16, "easing": "INOUTSINE", "turn": 0, "comment": "release the arms separately", "rightArm": {"pitch": -28, "yaw": -9, "roll": 11, "bend": 35}, "leftArm": {"pitch": -22, "yaw": 11, "roll": -9, "bend": 24}, "body": {"pitch": 5, "yaw": 1, "roll": -1}, "head": {"pitch": 0, "yaw": -2, "roll": 0}, "rightLeg": {"pitch": -9, "yaw": 0, "roll": 0, "bend": 11}, "leftLeg": {"pitch": 9, "yaw": 0, "roll": 0, "bend": 17}},
+      {"tick": 21, "easing": "OUTQUAD", "turn": 0, "comment": "settle", "rightArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftArm": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "body": {"pitch": 0, "yaw": 0, "roll": 0}, "head": {"pitch": 0, "yaw": 0, "roll": 0}, "rightLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}, "leftLeg": {"pitch": 0, "yaw": 0, "roll": 0, "bend": 0}}
+    ]
+  }
+}

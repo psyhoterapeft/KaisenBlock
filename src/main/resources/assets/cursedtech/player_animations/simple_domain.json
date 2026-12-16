@@ -1,0 +1,170 @@
+{
+  "version": 3,
+  "name": "simple_domain",
+  "author": "cursedtech",
+  "description": "simple_domain",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 10,
+    "stopTick": 13,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": false,
+    "moves": [
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "body": {
+          "pitch": 6
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -70
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "yaw": -20
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "pitch": -70
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "yaw": 20
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightLeg": {
+          "pitch": -8
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftLeg": {
+          "pitch": -8
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -85
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "yaw": -34
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "pitch": -85
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "yaw": 34
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "body": {
+          "pitch": 3
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "body": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "yaw": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "yaw": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightLeg": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftLeg": {
+          "pitch": 0
+        }
+      }
+    ]
+  }
+}

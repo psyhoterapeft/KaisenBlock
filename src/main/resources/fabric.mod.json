@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "cursedtech",
+  "version": "${version}",
+  "name": "KaisenBlock",
+  "description": "A Jujutsu Kaisen fan mod: cursed techniques, animated domains, shikigami, Rika, and the Jogo boss fight.",
+  "authors": ["notnyashka"],
+  "contact": {
+    "homepage": "https://github.com/psyhoterapeft/KaisenBlock",
+    "sources": "https://github.com/psyhoterapeft/KaisenBlock",
+    "issues": "https://github.com/psyhoterapeft/KaisenBlock/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/cursedtech/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.cursedtech.CursedTech"],
+    "client": ["com.cursedtech.client.CursedTechClient"],
+    "fabric-gametest": ["com.cursedtech.test.DomainBarrierTests", "com.cursedtech.test.YutaTests", "com.cursedtech.test.CombatRhythmTests", "com.cursedtech.test.AudioEngineTests", "com.cursedtech.entity.JogoTests", "com.cursedtech.state.SyncTests", "com.cursedtech.test.WarningTests", "com.cursedtech.test.TechniqueVariantsTests", "com.cursedtech.test.InfinityTests", "com.cursedtech.test.ShadowSpiritTests"]
+  },
+  "mixins": [
+    "cursedtech.mixins.json",
+    { "config": "cursedtech.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.9",
+    "playeranimator": ">=2.0.4"
+  }
+}

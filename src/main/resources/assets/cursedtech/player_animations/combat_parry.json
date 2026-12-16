@@ -1,0 +1,138 @@
+{
+  "version": 3,
+  "name": "combat_parry",
+  "author": "cursedtech",
+  "description": "combat_parry",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 10,
+    "stopTick": 13,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": true,
+    "easeBeforeKeyframe": false,
+    "moves": [
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "body": {
+          "yaw": -12
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -95
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "yaw": -27
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "pitch": -85
+        }
+      },
+      {
+        "tick": 1,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "yaw": 30
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "body": {
+          "yaw": 10
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -66
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "yaw": -18
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "pitch": -75
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "yaw": 15
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "body": {
+          "yaw": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "rightArm": {
+          "yaw": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "pitch": 0
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "OUTEXPO",
+        "turn": 0,
+        "leftArm": {
+          "yaw": 0
+        }
+      }
+    ]
+  }
+}

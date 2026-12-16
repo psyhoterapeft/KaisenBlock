@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WLW",
+    "LWL",
+    "LLL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "W": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "id": "cursedtech:sukuna_jacket",
+    "count": 1
+  }
+}

@@ -1,0 +1,702 @@
+{
+  "domain_open": {
+    "subtitle": "subtitles.cursedtech.domain_open",
+    "sounds": [
+      "cursedtech:domain_open"
+    ]
+  },
+  "barrier_hit": {
+    "subtitle": "subtitles.cursedtech.barrier_hit",
+    "sounds": [
+      "cursedtech:barrier_hit"
+    ]
+  },
+  "barrier_break": {
+    "subtitle": "subtitles.cursedtech.barrier_break",
+    "sounds": [
+      "cursedtech:barrier_break"
+    ]
+  },
+  "shadow": {
+    "subtitle": "subtitles.cursedtech.shadow",
+    "sounds": [
+      "cursedtech:shadow"
+    ]
+  },
+  "cue_blue_windup": {
+    "subtitle": "subtitles.cursedtech.cue_blue_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/blue_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_blue_charge": {
+    "subtitle": "subtitles.cursedtech.cue_blue_charge",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/blue_charge",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_blue_release": {
+    "subtitle": "subtitles.cursedtech.cue_blue_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/blue_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_blue_impact": {
+    "subtitle": "subtitles.cursedtech.cue_blue_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/blue_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/blue_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_blue_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_blue_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/blue_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_blue_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_blue_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/blue_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_red_windup": {
+    "subtitle": "subtitles.cursedtech.cue_red_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/red_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_red_charge": {
+    "subtitle": "subtitles.cursedtech.cue_red_charge",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/red_charge",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_red_release": {
+    "subtitle": "subtitles.cursedtech.cue_red_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/red_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_red_travel": {
+    "subtitle": "subtitles.cursedtech.cue_red_travel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/red_travel",
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "cue_red_impact": {
+    "subtitle": "subtitles.cursedtech.cue_red_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/red_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/red_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_red_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_red_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/red_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_red_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_red_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/red_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_purple_windup": {
+    "subtitle": "subtitles.cursedtech.cue_purple_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/purple_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_purple_charge": {
+    "subtitle": "subtitles.cursedtech.cue_purple_charge",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/purple_charge",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_purple_release": {
+    "subtitle": "subtitles.cursedtech.cue_purple_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/purple_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_purple_travel": {
+    "subtitle": "subtitles.cursedtech.cue_purple_travel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/purple_travel",
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "cue_purple_impact": {
+    "subtitle": "subtitles.cursedtech.cue_purple_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/purple_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/purple_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_purple_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_purple_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/purple_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_purple_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_purple_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/purple_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_fuga_windup": {
+    "subtitle": "subtitles.cursedtech.cue_fuga_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fuga_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_fuga_charge": {
+    "subtitle": "subtitles.cursedtech.cue_fuga_charge",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fuga_charge",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_fuga_release": {
+    "subtitle": "subtitles.cursedtech.cue_fuga_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fuga_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_fuga_travel": {
+    "subtitle": "subtitles.cursedtech.cue_fuga_travel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fuga_travel",
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "cue_fuga_impact": {
+    "subtitle": "subtitles.cursedtech.cue_fuga_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fuga_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/fuga_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_fuga_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_fuga_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fuga_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_fuga_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_fuga_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fuga_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_wcs_windup": {
+    "subtitle": "subtitles.cursedtech.cue_wcs_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/wcs_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_wcs_charge": {
+    "subtitle": "subtitles.cursedtech.cue_wcs_charge",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/wcs_charge",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_wcs_release": {
+    "subtitle": "subtitles.cursedtech.cue_wcs_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/wcs_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_wcs_impact": {
+    "subtitle": "subtitles.cursedtech.cue_wcs_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/wcs_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/wcs_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_wcs_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_wcs_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/wcs_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_wcs_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_wcs_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/wcs_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_black_flash_release": {
+    "subtitle": "subtitles.cursedtech.cue_black_flash_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/black_flash_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_black_flash_impact": {
+    "subtitle": "subtitles.cursedtech.cue_black_flash_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/black_flash_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/black_flash_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_black_flash_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_black_flash_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/black_flash_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_rika_windup": {
+    "subtitle": "subtitles.cursedtech.cue_rika_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/rika_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_rika_charge": {
+    "subtitle": "subtitles.cursedtech.cue_rika_charge",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/rika_charge",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_rika_release": {
+    "subtitle": "subtitles.cursedtech.cue_rika_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/rika_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_rika_impact": {
+    "subtitle": "subtitles.cursedtech.cue_rika_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/rika_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/rika_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_rika_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_rika_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/rika_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_rika_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_rika_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/rika_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_shikigami_windup": {
+    "subtitle": "subtitles.cursedtech.cue_shikigami_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/shikigami_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_shikigami_charge": {
+    "subtitle": "subtitles.cursedtech.cue_shikigami_charge",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/shikigami_charge",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_shikigami_release": {
+    "subtitle": "subtitles.cursedtech.cue_shikigami_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/shikigami_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_shikigami_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_shikigami_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/shikigami_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_shikigami_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_shikigami_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/shikigami_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_domain_impact": {
+    "subtitle": "subtitles.cursedtech.cue_domain_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/domain_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/domain_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_clash_impact": {
+    "subtitle": "subtitles.cursedtech.cue_clash_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/clash_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/clash_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_fist_windup": {
+    "subtitle": "subtitles.cursedtech.cue_fist_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fist_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_fist_charge": {
+    "subtitle": "subtitles.cursedtech.cue_fist_charge",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fist_charge",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_fist_release": {
+    "subtitle": "subtitles.cursedtech.cue_fist_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fist_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_fist_impact": {
+    "subtitle": "subtitles.cursedtech.cue_fist_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fist_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/fist_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_fist_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_fist_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fist_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_fist_recovery": {
+    "subtitle": "subtitles.cursedtech.cue_fist_recovery",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/fist_recovery",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "cue_infinity_impact": {
+    "subtitle": "subtitles.cursedtech.cue_infinity_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/infinity_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/infinity_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_dismantle_release": {
+    "subtitle": "subtitles.cursedtech.cue_dismantle_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/dismantle_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_dismantle_impact": {
+    "subtitle": "subtitles.cursedtech.cue_dismantle_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/dismantle_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/dismantle_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_cleave_impact": {
+    "subtitle": "subtitles.cursedtech.cue_cleave_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/cleave_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/cleave_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_jogo_impact": {
+    "subtitle": "subtitles.cursedtech.cue_jogo_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/jogo_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/jogo_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_jogo_rumble_impact": {
+    "subtitle": "subtitles.cursedtech.cue_jogo_rumble_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/jogo_rumble_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/jogo_rumble_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_ten_shadows_windup": {
+    "subtitle": "subtitles.cursedtech.cue_ten_shadows_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/ten_shadows_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_ten_shadows_release": {
+    "subtitle": "subtitles.cursedtech.cue_ten_shadows_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/ten_shadows_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_ten_shadows_impact": {
+    "subtitle": "subtitles.cursedtech.cue_ten_shadows_impact",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/ten_shadows_impact",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "cursedtech:cursed/ten_shadows_impact_alt",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "cue_ten_shadows_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_ten_shadows_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/ten_shadows_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_void_fast_windup": {
+    "subtitle": "subtitles.cursedtech.cue_void_fast_windup",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/void_fast_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "cue_void_fast_release": {
+    "subtitle": "subtitles.cursedtech.cue_void_fast_release",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/void_fast_release",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cue_void_fast_cancel": {
+    "subtitle": "subtitles.cursedtech.cue_void_fast_cancel",
+    "sounds": [
+      {
+        "name": "cursedtech:cursed/void_fast_cancel",
+        "attenuation_distance": 24
+      }
+    ]
+  }
+}
