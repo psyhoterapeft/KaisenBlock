@@ -87,6 +87,6 @@
 
 ![Промоарт — Рика против Дзёго](docs/media/KaisenBlock-Cover.jpg)
 
-**Автор проекта и моделей Рики, Дзёго и Храма** — NotNyashka · [Лицензия MIT](LICENSE)
+**Автор проекта и моделей Рики, Дзёго и Храма** — [psyhoterapeft](https://github.com/psyhoterapeft) · [Лицензия MIT](LICENSE)
 
 KaisenBlock — неофициальный фанатский проект. Он не связан с правообладателями Jujutsu Kaisen, Mojang или Microsoft. Обложки и иконка созданы с помощью ИИ. В галерее боя показаны кадры из игры.
